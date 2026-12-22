@@ -21,7 +21,7 @@ import (
 )
 
 const (
-	version       = "1.25.14"
+	version       = "1.25.15"
 	confdir       = ".m2m.conf"
 	deftimeoutsec = 200
 )
